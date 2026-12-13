@@ -1,6 +1,6 @@
 # 三体 · 水滴
 
-《三体Ⅱ·黑暗森林》中「水滴」与联合舰队的视觉复现。Blender 离线渲染工程 + Three.js 单文件交互网页，保留 V1–V4 四轮迭代的完整工程、成片、源码与自查记录。
+《三体Ⅱ·黑暗森林》中「水滴」与联合舰队的视觉复现。Blender 离线渲染工程 + Three.js 单文件交互网页，保留 V1–V5 五轮迭代的完整工程、成片、源码与自查记录。
 
 ## 版本与目录
 
@@ -10,12 +10,13 @@
 | `V2/` | 阵列与点 | `水滴_阵列与点_V2.blend`、`frames/`、`构建与自查记录_V2.md` |
 | `V3/` | 潮汐边界 | `threebody_droplet_v3.html`、`水滴_阵列与点_V3.blend`、`frames/Tide_*.png`、`src/` |
 | `V4/` | 掠日 | `threebody_droplet_v4.html`、`水滴_阵列与点_V4.blend`、`frames/Eclipse_*.png`、`src/` |
+| `V5/` | 主舰 K-01 · 木星轨道 | `threebody_droplet_v5.html`、`水滴_工业电影版_V5.blend`、`src/`（场景/打包/验证脚本与 `checks/` 试片） |
 
 `Three-Body-Droplet-Blender-V1-V2.zip` 是 V1–V2 的整体打包备份；各版本目录下的 `checks/` 为低清试片与验收截图。
 
 ## 怎么看
 
-- **交互网页**：直接双击 `V3/threebody_droplet_v3.html` 或 `V4/threebody_droplet_v4.html`，用开启硬件加速、支持 WebGL 2 的新版 Chrome / Edge 从 `file://` 打开，单文件即可离线运行，无需服务器和联网。快捷键与操作见 `V3/使用与自查记录.md`、`V4/使用说明.md`。
+- **交互网页**：直接双击 `V3/threebody_droplet_v3.html`、`V4/threebody_droplet_v4.html` 或 `V5/threebody_droplet_v5.html`，用开启硬件加速、支持 WebGL 2 的新版 Chrome / Edge 从 `file://` 打开，单文件即可离线运行，无需服务器和联网。快捷键与操作见 `V3/使用与自查记录.md`、`V4/使用说明.md`；V5 的操作提示在页面内。
 - **离线工程与成片**：用 Blender 5.2.5 LTS 打开对应 `.blend`；时间线第 1–4 帧是四个独立分镜，不是连续动画。`frames/` 内为 2048 × 1152、16 位 RGB PNG 成片。
 - **重建 / 复测**：`src/` 仅为构建留档，使用网页或工程时不需要。重建命令与依赖见各版本说明文档。
 
